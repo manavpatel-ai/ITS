@@ -1,0 +1,13 @@
+Flask
+flask_cors  # or latest tested version
+numpy
+opencv-python-headless # or opencv-python if you need GUI
+pandas
+psycopg2
+requests
+SQLAlchemy
+torch
+torchvision
+torchaudio
+ultralytics
+gunicorn
